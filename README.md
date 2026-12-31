@@ -1,38 +1,45 @@
 # Java DSA
 
-A collection of Java programs and practice problems I work through while learning Data Structures and Algorithms (DSA), from fundamentals to more advanced topics.
+A collection of Java programs and practice problems that I work through while learning Data Structures and Algorithms (DSA), from fundamentals to more advanced topics.
 
-## Topics
+## Topics Covered
 
 - **Arrays** — array operations and problem-solving
-- **2D Arrays** — matrix traversal and searching
+- **2D Arrays** — matrix traversal, searching, and common matrix problems
 - **Bit Manipulation** — bitwise operators and common bit tricks
-- **Recursion** — recursive problem-solving, including sorting and string problems
+- **Linked List** — basic operations, insertion, and searching
+- **Object-Oriented Programming (OOP)** — classes, objects, and inheritance
+- **Recursion** — recursive problem-solving, including strings, sorting, and mathematical problems
 
 ## Repository Structure
 
 ```text
 DSA/
 ├── Array/
+│   └── Array_Lab_Sessions/
 ├── 2-D_Array/
+│   └── ses_1_Array & ArrayList/
 ├── Bit_Manipulation/
 │   └── Lectures/
+├── Linked List/
+├── OOPS/
+│   ├── Lec1/
+│   └── Lec2 (Inheritence)/
 └── Recursion/
-    ├── Lecture/
-    └── Assignment/
+    ├── Assignment/
+    └── Lecture/
 ```
 
-The folders are organized by topic, with lecture examples and assignments kept in their respective folders where applicable.
+The folders are organized by topic. Lecture examples, lab-session programs, and assignments are kept in their respective folders where applicable.
 
 ## How to Use
 
 1. Open a topic folder.
-2. Read and run the Java program.
-3. Trace the logic with a small example.
-4. Experiment with inputs and solve related problems.
-
-These programs are part of an ongoing learning process. Some implementations follow the constraints and approach of a specific lecture or assignment rather than aiming to be general-purpose library code.
+2. Choose a Java program.
+3. Read the code and trace its logic with a small example.
+4. Run the program and experiment with different inputs.
+5. Practice related problems to strengthen your understanding.
 
 ## Progress
 
-Topics and solutions will be added as I continue practicing Java and DSA.
+This repository is a work in progress. New topics, lecture examples, and practice solutions will be added as I continue learning and practicing Java DSA.
